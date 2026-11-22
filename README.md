@@ -1,6 +1,6 @@
 # bit-field-docs
 
-🇩 🇪  **Deutsche Beschreibung:** [bit-field-docs auf bit-field.de](https://linux.bit-field.de/bit-field-docs.de.html)
+&#x1F1E9;&#x1F1EA;  **Deutsche Beschreibung:** [bit-field-docs auf bit-field.de](https://linux.bit-field.de/bit-field-docs.de.html)
 
 **Find your documents – without changing the way you organize them.**
 
