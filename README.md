@@ -1,16 +1,20 @@
 # bit-field-docs
 
-🇩🇪 **Deutsche Beschreibung:** [bit-field-docs auf bit-field.de](https://linux.bit-field.de/bit-field-docs.de.html)
- 
-**Document management with OCR, automatic classification and search.**
+🇩 🇪  **Deutsche Beschreibung:** [bit-field-docs auf bit-field.de](https://linux.bit-field.de/bit-field-docs.de.html)
 
-bit-field-docs helps you collect, process and organize documents from different sources. It supports scanned images as well as existing PDF files, extracts text using OCR where necessary, assigns labels and makes documents searchable.
+**Find your documents – without changing the way you organize them.**
+
+Your documents stay where they are. bit-field-docs helps you find them again.
+
+bit-field-docs adds full-text search and automatic labeling to your existing document folders. It processes scanned images and PDF files, extracts text using OCR where necessary, and makes document contents searchable.
+
+No new filing system, no prescribed workflow, and no cloud service required.
 
 ---
 
 ## Features
 
-- Import documents from JPG, PNG and PDF files.
+- Process existing JPG, PNG and PDF files.
 - Scan documents directly using SANE-compatible scanners.
 - OCR with Tesseract and OCRmyPDF.
 - Extract existing PDF text without unnecessary OCR.
@@ -20,6 +24,7 @@ bit-field-docs helps you collect, process and organize documents from different 
 - Search document text and labels.
 - Combine multiple search terms using AND logic.
 - Store document metadata and extracted text in an SQLite database.
+- Keep your existing directory structure.
 
 ## Installation
 
@@ -112,27 +117,23 @@ For further options, use:
 ./scan_organizer.py search --help
 ```
 
-## Directory structure
+## Working with your existing folders
 
-After installation:
+bit-field-docs does not require you to move your documents into a new system or adopt a predefined filing structure.
 
-```text
-~/bit-field-docs/
-├── scan_organizer.py
-├── core/
-│   └── __init__.py
-├── config/
-│   ├── settings.py
-│   └── ...
-├── requirements.txt
-└── ...
-```
+You decide where your documents are stored and how your folders are organized.
 
-The Python virtual environment is kept separately:
+By default, processed documents and the database are stored in:
 
 ```text
-~/.venvs/bit-field-docs/
+~/scans/                 # Scanner input
+~/dokumente/             # Processed documents
+    ├── Invoices/
+    ├── Contracts/
+    └── documents.db     # SQLite database
 ```
+
+The folder structure can be adapted to your own requirements.
 
 ## Configuration
 
@@ -142,11 +143,17 @@ Application settings are defined in:
 config/settings.py
 ```
 
-Keyword-based automatic classification can be customized using the configuration files in:
+Keyword-based automatic labeling can be customized using the configuration files in:
 
 ```text
 config/
 ```
+
+## What's next?
+
+We are currently working on an integration with the Caja file manager.
+
+The goal is to make common tasks available directly from the file manager's context menu – for example, searching a database or indexing a directory.
 
 ## Troubleshooting
 
@@ -194,5 +201,4 @@ pip check
 **bit-field-docs**  
 A software project by bit-field  
 https://bit-field.de
-
 
