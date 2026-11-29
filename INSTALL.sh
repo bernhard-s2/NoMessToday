@@ -1,8 +1,8 @@
-#!/bin/bash
+#!/usr/bin/env bash
 
-# bit-field-docs – Installation
-# Projektverzeichnis: ~/bit-field-docs
-# Python-Umgebung: ~/.venvs/bit-field-docs
+# NoMessToday – Installation
+# Projektverzeichnis: ~/NoMessToday
+# Python-Umgebung: ~/.venvs/NoMessToday
 
 set -e
 
@@ -10,10 +10,10 @@ set -e
 # Konfiguration
 # --------------------------------------------------
 
-PROJECT_DIR="$HOME/bit-field-docs"
-VENV_DIR="$HOME/.venvs/bit-field-docs"
+PROJECT_DIR="$HOME/NoMessToday"
+VENV_DIR="$HOME/.venvs/NoMessToday"
 
-ARCHIVE_NAME="scan_organizer_cli.tar.gz"
+ARCHIVE_NAME="NoMessToday.tar.gz"
 ARCHIVE_URL="https://linux.bit-field.de/downloads/$ARCHIVE_NAME"
 
 # --------------------------------------------------
@@ -131,7 +131,8 @@ if [[ -n "$ARCHIVE" ]]; then
 
 elif [[ "$LOCAL" == true ]]; then
 
-    ARCHIVE="$HOME/$ARCHIVE_NAME"
+    #ARCHIVE="$HOME/$ARCHIVE_NAME"
+    ARCHIVE="$(dirname "$(realpath "$0")")/$ARCHIVE_NAME"
 
     if [[ ! -f "$ARCHIVE" ]]; then
         echo -e "${RED}Lokales Archiv nicht gefunden:${NC}"

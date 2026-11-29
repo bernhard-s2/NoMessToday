@@ -1,12 +1,12 @@
-# bit-field-docs
+# NoMessToday
 
-&#x1F1E9;&#x1F1EA;  **Deutsche Beschreibung:** [bit-field-docs auf bit-field.de](https://linux.bit-field.de/bit-field-docs.de.html)
+🇩 🇪  **Deutsche Beschreibung:** [NoMessToday auf bit-field.de](https://linux.bit-field.de/NoMessToday.de.html)
 
 **Find your documents – without changing the way you organize them.**
 
-Your documents stay where they are. bit-field-docs helps you find them again.
+Your documents stay where they are. NoMessToday helps you find them again.
 
-bit-field-docs adds full-text search and automatic labeling to your existing document folders. It processes scanned images and PDF files, extracts text using OCR where necessary, and makes document contents searchable.
+NoMessToday adds full-text search and automatic labeling to your existing document folders. It processes scanned images and PDF files, extracts text using OCR where necessary, and makes document contents searchable.
 
 No new filing system, no prescribed workflow, and no cloud service required.
 
@@ -48,13 +48,13 @@ chmod +x INSTALL.sh
 
 The installer creates:
 
-- Application directory: `~/bit-field-docs`
-- Python virtual environment: `~/.venvs/bit-field-docs`
+- Application directory: `~/NoMessToday`
+- Python virtual environment: `~/.venvs/NoMessToday`
 
 ### Activate the Python environment
 
 ```bash
-source ~/.venvs/bit-field-docs/bin/activate
+source ~/.venvs/NoMessToday/bin/activate
 ```
 
 ## Usage
@@ -62,7 +62,7 @@ source ~/.venvs/bit-field-docs/bin/activate
 Change to the application directory:
 
 ```bash
-cd ~/bit-field-docs
+cd ~/NoMessToday
 ```
 
 ### Process a document
@@ -119,7 +119,7 @@ For further options, use:
 
 ## Working with your existing folders
 
-bit-field-docs does not require you to move your documents into a new system or adopt a predefined filing structure.
+NoMessToday does not require you to move your documents into a new system or adopt a predefined filing structure.
 
 You decide where your documents are stored and how your folders are organized.
 
@@ -192,13 +192,14 @@ Make sure the scanner is switched on and connected. Depending on the device, add
 Activate the virtual environment and check dependencies:
 
 ```bash
-source ~/.venvs/bit-field-docs/bin/activate
+source ~/.venvs/NoMessToday/bin/activate
 pip check
 ```
 
 ---
 
-**bit-field-docs**  
+**NoMessToday**  
 A software project by bit-field  
 https://bit-field.de
+
 
