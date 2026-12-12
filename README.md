@@ -78,6 +78,7 @@ Supported formats:
 - JPG / JPEG
 - PNG
 - PDF
+- TXT
 
 Options:
 
